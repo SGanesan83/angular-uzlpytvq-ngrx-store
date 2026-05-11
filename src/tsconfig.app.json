@@ -1,0 +1,10 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../out-tsc/app",
+    "types": [],
+    "target": "es2023"
+  },
+  "files": ["main.ts"],
+  "include": ["**/*.d.ts"]
+}
